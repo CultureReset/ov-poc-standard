@@ -1,11 +1,19 @@
-> **CultureReset fork of [LFDT-ProofOfControl/ov-poc-standard](https://github.com/LFDT-ProofOfControl/ov-poc-standard).** The Proof-of-Control Standard (PoC) is a catalogue of verifiable requirements for AI agent systems.
->
-> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/LFDT-ProofOfControl/ov-poc-standard).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[LFDT-ProofOfControl/ov-poc-standard](https://github.com/LFDT-ProofOfControl/ov-poc-standard)** (default branch `master`). Upstream describes itself as: The Proof-of-Control Standard (PoC) is a catalogue of verifiable requirements for AI agent systems.
+
+- **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `b27f9a8` (2026-09-17). Upstream `master` now has 34 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/LFDT-ProofOfControl/ov-poc-standard).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `5dff7ad` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
